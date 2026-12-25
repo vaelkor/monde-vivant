@@ -1,0 +1,113 @@
+﻿MONDE VIVANT (V5 corrigée) : CRÉDITS ET LICENCES
+========================================================================
+Ce fichier accompagne le jeu : le garder à côté de MondeVivant.exe, avec LICENCES_GODOT.txt et le dossier ia/.
+Les images, le code, l'histoire, les villes, les véhicules, les animaux, les sons et les marques « Vaelkor » du jeu
+ont été faits pour lui. Le reste est listé ici.
+
+1. PIÈCES SOUS LICENCE CC BY (nom de l'auteur obligatoire)
+------------------------------------------------------------------------
+Toutes viennent de la MakeHuman Community (http://www.makehumancommunity.org/) et servent aux habitants.
+TOUTES ONT ÉTÉ MODIFIÉES : ajustées au personnage, image réduite et parfois reteintée.
+Textes des licences : CC BY 4.0  https://creativecommons.org/licenses/by/4.0/deed.fr
+                      CC BY 3.0  https://creativecommons.org/licenses/by/3.0/deed.fr
+
+- « elvs_micky_afro », par Elvaerwyn. CC BY (version non précisée par l'auteur ; lien : 4.0). Modifié. Sert de : cheveux de pnj_1.
+    Source : http://www.makehumancommunity.org/node/2817
+    Licence : https://creativecommons.org/licenses/by/4.0/
+- « punkduck_female_tight_jeans », par punkduck. CC BY 3.0. Modifié. Sert de : jean de pnj_1.
+    Source : http://www.makehumancommunity.org/node/391
+    Licence : https://creativecommons.org/licenses/by/3.0/
+- « punkduck_comfortable_sneakers », par punkduck. CC BY 3.0. Modifié. Sert de : baskets de pnj_1.
+    Source : http://www.makehumancommunity.org/node/438
+    Licence : https://creativecommons.org/licenses/by/3.0/
+- « mindfront_knitted_sweater_01 », par Mindfront (Suède). CC BY 4.0. Modifié. Sert de : pull de pnj_2.
+    Source : http://www.makehumancommunity.org/node/660
+    Licence : https://creativecommons.org/licenses/by/4.0/
+- « mindfront_male_trousers_1 », par Mindfront (Suède). CC BY 4.0. Modifié. Sert de : pantalon de pnj_2.
+    Source : http://www.makehumancommunity.org/node/746
+    Licence : https://creativecommons.org/licenses/by/4.0/
+- « mindfront_shoes_oxford_male », par Mindfront (Suède). CC BY 4.0. Modifié. Sert de : chaussures de pnj_2.
+    Source : http://www.makehumancommunity.org/node/620
+    Licence : https://creativecommons.org/licenses/by/4.0/
+- « elvs_male_tankshirt1 », par Elvaerwyn. CC BY (version non précisée par l'auteur ; lien : 4.0). Modifié. Sert de : haut de pnj_4.
+    Source : http://www.makehumancommunity.org/node/1804
+    Licence : https://creativecommons.org/licenses/by/4.0/
+- « mindfront_male_swimming_trunks_01 », par Mindfront (Suède). CC BY 4.0. Modifié. Sert de : short de pnj_4.
+    Source : http://www.makehumancommunity.org/node/329
+    Licence : https://creativecommons.org/licenses/by/4.0/
+- « elvs_male_flip_flop_sandals1 », par Elvaerwyn. CC BY (version non précisée par l'auteur ; lien : 4.0). Modifié. Sert de : sandales de pnj_4.
+    Source : http://www.makehumancommunity.org/node/1453
+    Licence : https://creativecommons.org/licenses/by/4.0/
+- « punkduck_female_short_jeans », par punkduck. CC BY 4.0. Modifié. Sert de : short en jean de pnj_5.
+    Source : http://www.makehumancommunity.org/node/392
+    Licence : https://creativecommons.org/licenses/by/4.0/
+- « punkduck_tennis_shoes », par punkduck. CC BY 3.0. Modifié. Sert de : chaussures de pnj_5.
+    Source : http://www.makehumancommunity.org/node/748
+    Licence : https://creativecommons.org/licenses/by/3.0/
+
+2. PIÈCES CC0 (domaine public ; auteurs cités par courtoisie)
+------------------------------------------------------------------------
+CC0 1.0 : https://creativecommons.org/publicdomain/zero/1.0/deed.fr
+
+Personnages
+- Corps, peaux, yeux, sourcils, cils, coiffures short01, short02, short04, long01, tenue male_casualsuit05, chaussures shoes01
+  et shoes06 : MakeHuman (Data Collection AB, Joel Palmius, Jonas Hauquier), libérés en CC0 en septembre 2020.
+- MargaretToigo (« MRT ») : toigo_basic_tucked_t-shirt, toigo_fisherman_sweater, toigo_wool_pants, toigo_flats, toigo_inverted_bob,
+  toigo_light_skin_female_freckles, toigo_long_01_ginger. Le haut rayé de pnj_5 est le toigo_fisherman_sweater, ajusté et repeint pour le jeu.
+- namuhekam_male_polo_shirt, par Namuhekam ; cortu_cargo_pants, par Cortu Johnstone.
+- Cheveux gris de pnj_2 : repeints pour le jeu à partir de l'image CC0 de short02.
+- Animations : Universal Animation Library 1 et 2, par Quaternius (https://quaternius.com/). « idle » et « ride » faites pour le jeu.
+
+Images de sols, murs, toits et meubles : Poly Haven (https://polyhaven.com/)
+- Grey Roof Tiles, par Rob Tuytel : https://polyhaven.com/a/grey_roof_tiles
+- Stony Dirt Path, par eye-candy.xyz : https://polyhaven.com/a/stony_dirt_path
+- White Plaster 02, par Rob Tuytel : https://polyhaven.com/a/white_plaster_02
+- Yellow Plaster, par Rob Tuytel : https://polyhaven.com/a/yellow_plaster
+- Cliff Side, par James Ray Cock, Jenelle van Heerden, Dario Barresi : https://polyhaven.com/a/cliff_side
+- Forest Leaves 03, par Rob Tuytel, Dimitrios Savva : https://polyhaven.com/a/forest_leaves_03
+- Gravel Ground 01, par Rob Tuytel : https://polyhaven.com/a/gravel_ground_01
+- Leafy Grass, par Charlotte Baglioni : https://polyhaven.com/a/leafy_grass
+- Sparse Grass, par Amal Kumar : https://polyhaven.com/a/sparse_grass
+- Mossy Stone Wall, par Amal Kumar : https://polyhaven.com/a/mossy_stone_wall
+- Snow 02, par Rob Tuytel : https://polyhaven.com/a/snow_02
+- Cobblestone Floor 04, par Rob Tuytel : https://polyhaven.com/a/cobblestone_floor_04
+- Wood Planks, par Amal Kumar : https://polyhaven.com/a/wood_planks
+- Weathered Planks, par Dario Barresi, Dimitrios Savva : https://polyhaven.com/a/weathered_planks
+- Rock 06, par Rob Tuytel : https://polyhaven.com/a/rock_06
+- Mossy Rock, par Rob Tuytel : https://polyhaven.com/a/mossy_rock
+- Coast Sand 01, par Rob Tuytel : https://polyhaven.com/a/coast_sand_01
+- Damp Beach Sand, par Dimitrios Savva : https://polyhaven.com/a/damp_beach_sand
+- Forest Ground 04, par Rob Tuytel, Rico Cilliers : https://polyhaven.com/a/forest_ground_04
+- Clay Roof Tiles 02, par Amal Kumar : https://polyhaven.com/a/clay_roof_tiles_02
+- Oak Veneer 01, par Jenelle van Heerden : https://polyhaven.com/a/oak_veneer_01
+- Brushed Concrete, par Dario Barresi, Dimitrios Savva : https://polyhaven.com/a/brushed_concrete
+- Farm Soil, par Amal Kumar : https://polyhaven.com/a/farm_soil
+- Wool Boucle, par colormass, Rico Cilliers : https://polyhaven.com/a/wool_boucle
+- Rough Linen, par colormass, Rico Cilliers : https://polyhaven.com/a/rough_linen
+- Brown Leather, par Rob Tuytel : https://polyhaven.com/a/brown_leather
+
+Plantes et rochers : modèles Poly Haven, modifiés (https://polyhaven.com/)
+- Island Tree 01, Jacaranda Tree, Fir Tree 01, Fern 02 (Rob Tuytel, Rico Cilliers) ; Tree Small 02, Shrub 02, 03 et 04, Boulder 01 (Rico Cilliers) ;
+  Rock Moss Set 01 et 02 (Kless Gyzen) ; Rock 07, Rock 09 (Jenelle van Heerden) ; Stone 01 (Dario Barresi, Rico Cilliers) ; Tree Stump 01 (Rob Tuytel).
+
+3. IMAGES FOURNIES PAR L'AUTEUR DU JEU
+------------------------------------------------------------------------
+Bitume, trottoir, béton, métal, façades, vitrine, affiche « Cola-Peps », roches, tissus, écorces, feuilles : fabriquées avec un générateur d'images
+(ChatGPT, Gemini), puis retouchées. Les autres affiches sont dessinées par les scripts du jeu.
+
+4. MOTEUR DU JEU
+------------------------------------------------------------------------
+Godot Engine 4.7, https://godotengine.org/ , licence MIT.
+Copyright (c) 2014-present Godot Engine contributors. Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+Texte complet, et celui des bibliothèques incluses dans le moteur : LICENCES_GODOT.txt
+
+5. DISCUSSION AVEC LES HABITANTS (dossier ia/)
+------------------------------------------------------------------------
+- llama.cpp, version b13548, par « The ggml authors », licence MIT : https://github.com/ggml-org/llama.cpp
+  Texte : ia/moteur/LICENSE-llama.cpp.txt. Composants qu'il contient (nlohmann/json, shaderc, cpp-httplib, wuffs…) : LICENCES_LLAMA_TIERS.txt
+- libomp.dll (LLVM OpenMP), Apache 2.0 avec exception LLVM : ia/moteur/LICENSE-LLVM-OpenMP
+- Modèle Ministral 3 3B Instruct 2512 (fichier .gguf, non modifié), par Mistral AI, licence Apache 2.0 : ia/modeles/LICENSE-Apache-2.0.txt
+  https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512-GGUF
+  Le modèle n'est pas une création du jeu. Tout tourne sur l'ordinateur du joueur, rien n'est envoyé sur Internet.
+
+Le jeu n'est affilié à aucun de ces auteurs, et aucun d'eux ne l'approuve ni ne le parraine.
